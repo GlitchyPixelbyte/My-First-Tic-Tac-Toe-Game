@@ -45,7 +45,7 @@ I enjoy experimenting with code, building games, creating pixel art, and turning
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
 ### ❌⭕ [My First Tic Tac Toe Game](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
 
@@ -67,23 +67,9 @@ My first small browser-based game, created with **HTML, CSS, and JavaScript**. I
 
 [![View Repository](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
 
----
+### 🌱 Upcoming Project
 
-### 🌻 The Tales of the EverMeadow (TTOTEM)
-
-A personal cozy, pixel-art, top-down RPG project I'm developing and exploring as a long-term game development goal.
-
-Inspired by games such as **Stardew Valley, Sun Haven, and Littlewood**.
-
-**Game ideas being explored**
-- 🌱 Farming and crop cultivation.
-- 🎣 Fishing mechanics.
-- ⛏️ Mining and exploration.
-- 🐾 Creatures, monsters, and combat.
-- 🏡 NPC interactions and quests.
-- 🎉 Festivals, events, and storytelling.
-
-**Tools:** Godot · GDScript · Pixel Art
+I'm working on a personal game development project. More details coming soon!
 
 ---
 
