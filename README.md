@@ -22,7 +22,7 @@ I enjoy experimenting with code, building games, creating pixel art, and turning
 
 - 🎓 Studying B.Tech CSE (AI & ML).
 - 🎮 Aspiring indie game developer.
-- 🤖 Exploring AI and Machine Learning.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 🎨 Interested in pixel art, game design, and creative tools.
 - 💻 Learning by building, debugging, and experimenting.
 - 🌱 Currently growing my skills in programming and game development.
@@ -45,26 +45,37 @@ I enjoy experimenting with code, building games, creating pixel art, and turning
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### ❌⭕ [My First Tic Tac Toe Game](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
 
-A small browser-based Tic Tac Toe project built with **HTML, CSS, and JavaScript**. This is an early web development project and a hands-on way to practise connecting a web page's structure, styling, and interactive behaviour.
+My first small browser-based game, created with **HTML, CSS, and JavaScript**. It helped me practise the basics of front-end development by building a playable two-player Tic Tac Toe game.
 
-**Built with:** HTML · CSS · JavaScript
+**Features**
+- 3×3 game board for two local players.
+- Alternating X and O turns.
+- Win detection across rows, columns, and diagonals.
+- Animated line highlighting the winning combination.
+- Reset button to start a new round.
+- Turn sound effect and a GIF reaction when someone wins.
+- Responsive layout for smaller screens.
 
-**What this project represents:**
-- Practising the foundations of front-end web development.
-- Using JavaScript to make a page interactive.
-- Bringing HTML, CSS, and JavaScript together in one small project.
+**Built with**
+- **HTML** — game structure and board.
+- **CSS** — layout, styling, hover effects, and responsive design.
+- **JavaScript** — turn handling, click interactions, win checking, and reset logic.
 
-[![View Repository](https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
+[![View Repository](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
+
+---
 
 ### 🌻 The Tales of the EverMeadow (TTOTEM)
 
-A personal **cozy, pixel-art, top-down RPG** concept inspired by games such as Stardew Valley, Sun Haven, and Littlewood.
+A personal cozy, pixel-art, top-down RPG project I'm developing and exploring as a long-term game development goal.
 
-Ideas being explored for the game include:
+Inspired by games such as **Stardew Valley, Sun Haven, and Littlewood**.
+
+**Game ideas being explored**
 - 🌱 Farming and crop cultivation.
 - 🎣 Fishing mechanics.
 - ⛏️ Mining and exploration.
@@ -83,7 +94,7 @@ Ideas being explored for the game include:
 | 🐍 Python | Programming fundamentals and problem solving |
 | ☕ Java | Object-oriented programming (OOP) |
 | 🌐 Web Development | HTML, CSS, and JavaScript fundamentals |
-| 🤖 AI & ML | Building foundations in artificial intelligence |
+| 🤖 AI & ML | Foundations of artificial intelligence |
 | 🎮 Godot | GDScript, game mechanics, and game systems |
 | 🕹️ Game Design | Gameplay systems, mechanics, and world-building |
 | 🎨 Pixel Art | Sprites, animation, and environments |
