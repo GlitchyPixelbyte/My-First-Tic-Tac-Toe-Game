@@ -1,15 +1,14 @@
-
 <div align="center">
 
-# 👋 Hey, I'm a Developer in Progress!
+# 👋 Hey, I'm Soul777EXT!
 
-### 🎮 Aspiring Game Developer | 💻 CSE Student | 🤖 AI & ML Enthusiast
+### 🎮 Aspiring Game Developer · 💻 B.Tech CSE (AI & ML) · 🤖 AI Enthusiast
 
 **Learning • Building • Experimenting • Repeating**
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=blue)
-![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=flat-square&color=yellow)
+![Profile Views](https://komarev.com/ghpvc/?username=Soul777EXT&color=blueviolet&style=flat-square)
+![GitHub followers](https://img.shields.io/github/followers/Soul777EXT?style=flat-square&color=blue)
+![GitHub stars](https://img.shields.io/github/stars/Soul777EXT?style=flat-square&color=yellow)
 
 </div>
 
@@ -17,127 +16,113 @@
 
 ## 🧑‍💻 About Me
 
-I'm a B.Tech Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning** at **ITM Skill University, Navi Mumbai**.
+I'm a **B.Tech Computer Science & Engineering student specializing in Artificial Intelligence and Machine Learning** at **ITM Skill University, Navi Mumbai**.
 
-I enjoy experimenting with programming, building games, creating pixel art, and turning random ideas into functional projects.
+I enjoy experimenting with code, building games, creating pixel art, and turning ideas into working projects. I'm using hands-on projects to strengthen my fundamentals and discover what I can create.
 
-- 🎓 B.Tech CSE (AI & ML) Student.
-- 🎮 Aspiring Indie Game Developer.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🎨 Interested in Pixel Art and Game Design.
-- 💻 Learning through practical projects and experimentation.
-- 🚀 Working towards becoming an independent game developer.
+- 🎓 Studying B.Tech CSE (AI & ML).
+- 🎮 Aspiring indie game developer.
+- 🤖 Exploring AI and Machine Learning.
+- 🎨 Interested in pixel art, game design, and creative tools.
+- 💻 Learning by building, debugging, and experimenting.
+- 🌱 Currently growing my skills in programming and game development.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-### Programming Languages
+### Programming & Web
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js" alt="Python, Java, HTML, CSS and JavaScript" />
 </p>
 
-### Game Development & Tools
+### Game Development & Workflow
 
 <p>
-<img src="https://skillicons.dev/icons?i=godot,unity,vscode,visualstudio,git,github" />
+  <img src="https://skillicons.dev/icons?i=godot,unity,vscode,visualstudio,git,github" alt="Godot, Unity, Visual Studio Code, Visual Studio, Git and GitHub" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 1. ❌⭕ Tiny Tic Tac Toe
+### ❌⭕ [My First Tic Tac Toe Game](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
 
-My first little browser-based game project, built using fundamental web technologies.
+A small browser-based Tic Tac Toe project built with **HTML, CSS, and JavaScript**. This is an early web development project and a hands-on way to practise connecting a web page's structure, styling, and interactive behaviour.
 
-**Technologies:**
-- HTML5
-- CSS3
-- JavaScript
+**Built with:** HTML · CSS · JavaScript
 
-**What I learned:**
-- Building web interfaces using HTML.
-- Styling layouts with CSS.
-- Implementing game logic using JavaScript.
-- Handling user interactions.
-- Understanding how different web technologies work together.
+**What this project represents:**
+- Practising the foundations of front-end web development.
+- Using JavaScript to make a page interactive.
+- Bringing HTML, CSS, and JavaScript together in one small project.
 
-🔗 **Repository:** [Tiny Tic Tac Toe](YOUR_TICTACTOE_REPOSITORY_LINK)
+[![View Repository](https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Soul777EXT/My-First-Tic-Tac-Toe-Game)
 
----
+### 🌻 The Tales of the EverMeadow (TTOTEM)
 
-### 2. 🌻 The Tales of the EverMeadow (TTOTEM)
+A personal **cozy, pixel-art, top-down RPG** concept inspired by games such as Stardew Valley, Sun Haven, and Littlewood.
 
-A personal game development project focused on creating a cozy, pixel-art, top-down RPG.
-
-Inspired by games like Stardew Valley, Sun Haven and Littlewood.
-
-**Planned Features:**
+Ideas being explored for the game include:
 - 🌱 Farming and crop cultivation.
 - 🎣 Fishing mechanics.
 - ⛏️ Mining and exploration.
-- 🐾 Monster hunting and combat.
+- 🐾 Creatures, monsters, and combat.
 - 🏡 NPC interactions and quests.
-- 🎉 Festivals, events and storytelling.
+- 🎉 Festivals, events, and storytelling.
 
-**Technologies:** Godot, GDScript and Pixel Art.
+**Tools:** Godot · GDScript · Pixel Art
 
 ---
 
 ## 📚 Currently Learning
 
-| Technology | Focus |
+| Area | Current focus |
 |:---|:---|
 | 🐍 Python | Programming fundamentals and problem solving |
-| ☕ Java | Object-Oriented Programming |
-| 🌐 HTML, CSS & JS | Front-end web development |
-| 🤖 AI & ML | Foundations of Artificial Intelligence |
-| 🎮 Godot | Game mechanics and GDScript |
-| 🎨 Pixel Art | Sprites, animation and environments |
-| 🕹️ Game Design | Game systems and mechanics |
+| ☕ Java | Object-oriented programming (OOP) |
+| 🌐 Web Development | HTML, CSS, and JavaScript fundamentals |
+| 🤖 AI & ML | Building foundations in artificial intelligence |
+| 🎮 Godot | GDScript, game mechanics, and game systems |
+| 🕹️ Game Design | Gameplay systems, mechanics, and world-building |
+| 🎨 Pixel Art | Sprites, animation, and environments |
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Soul777EXT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Soul777EXT's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soul777EXT&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Soul777EXT&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🎯 My Goals
+## 🎯 Goals
 
-- [ ] Become proficient in Python and Java.
-- [ ] Develop strong problem-solving skills.
-- [ ] Learn AI and Machine Learning.
-- [ ] Build and publish independent games.
-- [ ] Improve my pixel art and game design skills.
-- [ ] Contribute to open-source projects.
-- [ ] Build something people genuinely enjoy using.
+- [ ] Strengthen my Python and Java skills.
+- [ ] Build confidence in problem solving and data structures.
+- [ ] Develop a practical understanding of AI and Machine Learning.
+- [ ] Build and publish original games.
+- [ ] Improve my pixel art, animation, and game design.
+- [ ] Explore open-source collaboration.
+- [ ] Keep turning ideas into finished projects.
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating and exploring interesting projects.
-
-Whether it's programming, game development, AI or creative experimentation, there's always something exciting to build!
+I'm interested in programming, game development, AI, and creative technology. I'm always happy to learn from other developers and collaborate on interesting projects.
 
 <div align="center">
 
-### Thanks for visiting! ⭐
+**Thanks for stopping by!** ⭐
 
-**Learning. Building. Experimenting. Repeating.**
+*Learning. Building. Experimenting. Repeating.* 🚀
 
 </div>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
