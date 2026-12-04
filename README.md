@@ -53,7 +53,7 @@ My first small browser-based game, created with **HTML, CSS, and JavaScript**. I
 
 **Features**
 - 3×3 game board for two local players.
-- Alternating X and O turns.
+- Alternating X and 0 turns (the second marker is currently the numeral zero in the code).
 - Win detection across rows, columns, and diagonals.
 - Animated line highlighting the winning combination.
 - Reset button to start a new round.
