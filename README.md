@@ -91,10 +91,10 @@ I'm working on a personal game development project. More details coming soon!
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Soul777EXT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Soul777EXT's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soul777EXT&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GlitchyPixelbyte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GlitchyPixelbyte's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GlitchyPixelbyte&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Soul777EXT&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=GlitchyPixelbyte&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
